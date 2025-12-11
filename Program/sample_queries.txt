@@ -1,0 +1,22 @@
+20 contoh pertanyaan untuk menguji model Q&A:
+
+1. Apa visi Program Studi Rekayasa Instrumentasi dan Automasi?
+2. Berapa jumlah dosen di prodi?
+3. Berapa beban SKS kurikulum?
+4. Dimana lokasi program studi?
+5. Bagaimana cara mendaftar mahasiswa baru?
+6. Apa prospek kerja lulusan?
+7. Apakah ada laboratorium praktikum?
+8. Sumber informasi pendaftaran di mana?
+9. Berapa jumlah mata kuliah?
+10. Apa alamat email resmi prodi?
+11. Bagaimana menjadi asisten perkuliahan?
+12. Apakah ada peluang magang di industri?
+13. Sebutkan mata kuliah unggulan.
+14. Apakah prodi mengadakan konferensi ilmiah?
+15. Apa contoh proyek mahasiswa di prodi?
+16. Apa topik penelitian yang umum di prodi?
+17. Bagaimana prodi mendukung penelitian mahasiswa?
+18. Apakah prodi menyediakan pelatihan robotika?
+19. Di mana saya bisa menemukan pengumuman prodi?
+20. Siapa yang bisa dihubungi untuk kerja sama?
